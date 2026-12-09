@@ -240,15 +240,6 @@ const proxyGroups = [
       "REJECT",
       "DIRECT"
     ],
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/bug.svg"
-  },
-  {
-    "name": "全局拦截",
-    "type": "select",
-    "proxies": [
-      "REJECT"
-    ],
-    "hidden": true,
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/block.svg"
   }
 ];
