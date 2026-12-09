@@ -136,7 +136,7 @@ const proxyGroups = [
     "url": "https://www.gstatic.com/generate_204",
     "lazy": true,
     "max-failed-times": 3,
-    "hidden": false,
+    "hidden": true,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|pro|IEPL|X))",
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/merry_go.svg"
   },
@@ -150,7 +150,7 @@ const proxyGroups = [
     "url": "https://www.gstatic.com/generate_204",
     "lazy": true,
     "max-failed-times": 3,
-    "hidden": false,
+    "hidden": true,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|pro|IEPL|X))",
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/merry_go.svg"
   },
