@@ -494,6 +494,12 @@ const ruleProviders = {
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Yandex/Yandex_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/yandex_no_resolve.yaml"
+  },
+  "youtube": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube_No_Resolve.yaml",
+    "path": "./ruleset/blackmatrix7/youtube_no_resolve.yaml"
   }
 };
 
@@ -527,6 +533,7 @@ const rules = [
   "RULE-SET,twitter,媒体服务,no-resolve",
   "RULE-SET,wikipedia,负载均衡(轮询),no-resolve",
   "RULE-SET,yandex,延迟选优,no-resolve",
+  "RULE-SET,youtube,媒体服务,no-resolve",
   "RULE-SET,icloud,苹果服务",
   "RULE-SET,apple,苹果服务",
   "RULE-SET,proxy,节点选择",
