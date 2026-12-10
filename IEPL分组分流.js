@@ -27,6 +27,19 @@ const proxyGroups = [
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg"
   },
   {
+    "name": "延迟选优",
+    "include-all": true,
+    "type": "url-test",
+    "interval": 300,
+    "timeout": 3000,
+    "url": "https://www.gstatic.com/generate_204",
+    "lazy": true,
+    "max-failed-times": 3,
+    "tolerance": 50,
+    "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
+    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
+  },
+  {
     "name": "电报消息",
     "type": "select",
     "proxies": [
@@ -124,19 +137,6 @@ const proxyGroups = [
     ],
     "filter": "^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X)).*$",
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
-  },
-  {
-    "name": "延迟选优",
-    "include-all": true,
-    "type": "url-test",
-    "interval": 300,
-    "timeout": 3000,
-    "url": "https://www.gstatic.com/generate_204",
-    "lazy": true,
-    "max-failed-times": 3,
-    "tolerance": 50,
-    "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
   },
   {
     "name": "故障转移",
@@ -412,9 +412,16 @@ const ruleProviders = {
   },
   "advertisinglite": {
     ...ruleProviderCommon,
-    "behavior": "domain",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/AdvertisingLite/AdvertisingLite_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/advertisingLite_no_resolve.yaml"
+    "behavior": "classical",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/AdvertisingLite/AdvertisingLite_Classical_No_Resolve.yaml",
+    "path": "./ruleset/blackmatrix7/advertisinglite_classical_no_resolve.yaml"
+  },
+  "AI": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt",
+    "path": "./ruleset/iab0x00/AI.txt"
   },
   "cloudflare": {
     ...ruleProviderCommon,
@@ -434,13 +441,6 @@ const ruleProviders = {
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Duckduckgo/Duckduckgo_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/duckduckgo_no_resolve.yaml"
   },
-  "AI": {
-    ...ruleProviderCommon,
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt",
-    "path": "./ruleset/iab0x00/AI.txt"
-  },
   "google": {
     ...ruleProviderCommon,
     "behavior": "classical",
@@ -452,6 +452,12 @@ const ruleProviders = {
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/microsoft_no_resolve.yaml"
+  },
+  "mozilla": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Mozilla/Mozilla_No_Resolve.yaml",
+    "path": "./ruleset/blackmatrix7/mozilla_no_resolve.yaml"
   },
   "pikpak": {
     ...ruleProviderCommon,
@@ -476,6 +482,12 @@ const ruleProviders = {
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitter/Twitter_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/twitter_no_resolve.yaml"
+  },
+  "twitch": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitch/Twitch_No_Resolve.yaml",
+    "path": "./ruleset/blackmatrix7/twitch_no_resolve.yaml"
   },
   "jsdelivr": {
     ...ruleProviderCommon,
@@ -523,14 +535,16 @@ const rules = [
   "RULE-SET,AI,AI节点",
   "RULE-SET,cloudflare,延迟选优,no-resolve",
   "RULE-SET,disqus,负载均衡(散列),no-resolve",
-  "RULE-SET,duckduckgo,延迟选优,no-resolve",
+  "RULE-SET,duckduckgo,负载均衡(散列),no-resolve",
   "RULE-SET,google,谷歌服务,no-resolve",
   "RULE-SET,microsoft,微软服务,no-resolve",
+  "RULE-SET,mozilla,负载均衡(散列),no-resolve",
   "RULE-SET,jsdelivr,负载均衡(散列),no-resolve",
   "RULE-SET,pikpak,媒体服务,no-resolve",
   "RULE-SET,tiktok,媒体服务,no-resolve",
   "RULE-SET,telegram,电报消息,no-resolve",
   "RULE-SET,twitter,媒体服务,no-resolve",
+  "RULE-SET,twitch,媒体服务,no-resolve",
   "RULE-SET,wikipedia,负载均衡(轮询),no-resolve",
   "RULE-SET,yandex,延迟选优,no-resolve",
   "RULE-SET,youtube,媒体服务,no-resolve",
@@ -543,4 +557,3 @@ const rules = [
   "GEOIP,CN,DIRECT",
   "MATCH,漏网之鱼"
 ];
-
