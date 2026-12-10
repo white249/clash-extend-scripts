@@ -22,6 +22,19 @@ const proxyGroups = [
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg"
   },
   {
+    "name": "延迟选优",
+    "include-all": true,
+    "type": "url-test",
+    "interval": 300,
+    "timeout": 3000,
+    "url": "https://www.gstatic.com/generate_204",
+    "lazy": true,
+    "max-failed-times": 3,
+    "tolerance": 50,
+    "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
+    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
+  },
+  {
     "name": "电报消息",
     "type": "select",
     "proxies": [
@@ -100,20 +113,6 @@ const proxyGroups = [
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
   },
   {
-    "name": "延迟选优",
-    "include-all": true,
-    "type": "url-test",
-    "interval": 300,
-    "timeout": 3000,
-    "url": "https://www.gstatic.com/generate_204",
-    "lazy": true,
-    "max-failed-times": 3,
-    "hidden": false,
-    "tolerance": 100,
-    "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
-  },
-  {
     "name": "故障转移",
     "include-all": true,
     "type": "fallback",
@@ -122,7 +121,6 @@ const proxyGroups = [
     "url": "https://www.gstatic.com/generate_204",
     "lazy": true,
     "max-failed-times": 3,
-    "hidden": false,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|港|HK|Hong ?Kong|🇭🇰|台湾|TW|Tai ?Wan|日本|JP|Japan|🇯🇵|新加坡|SG|Singapore|🇸🇬|美国|US|USA|United ?States|🇺🇸))",
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/ambulance.svg"
   },
@@ -436,7 +434,7 @@ const rules = [
   "RULE-SET,AI,AI节点",
   "RULE-SET,cloudflare,延迟选优,no-resolve",
   "RULE-SET,disqus,负载均衡(散列),no-resolve",
-  "RULE-SET,duckduckgo,延迟选优,no-resolve",
+  "RULE-SET,duckduckgo,负载均衡(散列),no-resolve",
   "RULE-SET,google,谷歌服务,no-resolve",
   "RULE-SET,microsoft,微软服务,no-resolve",
   "RULE-SET,mozilla,负载均衡(散列),no-resolve",
