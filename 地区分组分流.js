@@ -340,6 +340,12 @@ const ruleProviders = {
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Duckduckgo/Duckduckgo_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/duckduckgo_no_resolve.yaml"
   },
+  "github": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "url": "https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/Github_No_Resolve.yaml",
+    "path": "./ruleset/blackmatrix7/github_no_resolve.yaml"
+  },
   "google": {
     ...ruleProviderCommon,
     "behavior": "classical",
@@ -435,6 +441,7 @@ const rules = [
   "RULE-SET,cloudflare,延迟选优,no-resolve",
   "RULE-SET,disqus,负载均衡(散列),no-resolve",
   "RULE-SET,duckduckgo,负载均衡(散列),no-resolve",
+  "RULE-SET,github,负载均衡(散列),no-resolve",
   "RULE-SET,google,谷歌服务,no-resolve",
   "RULE-SET,microsoft,微软服务,no-resolve",
   "RULE-SET,mozilla,负载均衡(散列),no-resolve",
