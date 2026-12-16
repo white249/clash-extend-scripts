@@ -340,12 +340,6 @@ const ruleProviders = {
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Duckduckgo/Duckduckgo_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/duckduckgo_no_resolve.yaml"
   },
-  "github": {
-    ...ruleProviderCommon,
-    "behavior": "classical",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/Github_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/github_no_resolve.yaml"
-  },
   "google": {
     ...ruleProviderCommon,
     "behavior": "classical",
