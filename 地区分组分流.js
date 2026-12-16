@@ -421,13 +421,9 @@ const ruleProviders = {
 };
 
 const rules = [
-  "DOMAIN-SUFFIX,xyz,DIRECT",
-  "DOMAIN-SUFFIX,pro,DIRECT",
-  "DOMAIN-SUFFIX,vip,DIRECT",
   "DOMAIN-SUFFIX,141ppv.com,负载均衡(轮询)",
   "DOMAIN-SUFFIX,bitwarden.com,负载均衡(散列)",
-  "DOMAIN,dictionary.cambridge.org,负载均衡(散列)",
-  "DOMAIN-KEYWORD,readest,DIRECT",
+  "DOMAIN,dictionary.cambridge.org,负载均衡(轮询)",
   "DOMAIN-SUFFIX,posthog.com,负载均衡(轮询)",
   "DOMAIN-SUFFIX,hero-sms.com,DIRECT",
   "DOMAIN,v2rayse.com,节点选择",
@@ -441,7 +437,6 @@ const rules = [
   "RULE-SET,cloudflare,延迟选优,no-resolve",
   "RULE-SET,disqus,负载均衡(散列),no-resolve",
   "RULE-SET,duckduckgo,负载均衡(散列),no-resolve",
-  "RULE-SET,github,负载均衡(散列),no-resolve",
   "RULE-SET,google,谷歌服务,no-resolve",
   "RULE-SET,microsoft,微软服务,no-resolve",
   "RULE-SET,mozilla,负载均衡(散列),no-resolve",
