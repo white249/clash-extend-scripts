@@ -469,8 +469,8 @@ const rules = [
   "RULE-SET,direct,DIRECT",
   "RULE-SET,lancidr,DIRECT",
   "RULE-SET,cncidr,DIRECT",
-  "GEOIP,LAN,DIRECT",
-  "GEOIP,CN,DIRECT",
+  "GEOIP,LAN,DIRECT,no-resolve",
+  "GEOIP,CN,DIRECT,no-resolve",
   "MATCH,漏网之鱼"
 ];
 
