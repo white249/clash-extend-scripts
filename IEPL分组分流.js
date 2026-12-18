@@ -489,10 +489,10 @@ const ruleProviders = {
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/google_no_resolve.yaml"
   },
-  "Mega_No_Resolve": {
+  "MEGA_No_Resolve": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Mega/Mega_No_Resolve.yaml",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/MEGA/MEGA_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/mega_no_resolve.yaml"
   },
   "Microsoft": {
@@ -561,7 +561,7 @@ const rules = [
   "RULE-SET,Cloudflare_No_Resolve,负载均衡(散列),no-resolve",
   "RULE-SET,Facebook_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,Google_No_Resolve,谷歌服务,no-resolve",
-  "RULE-SET,Mega_No_Resolve,媒体服务,no-resolve",
+  "RULE-SET,MEGA_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,Microsoft,微软服务",
   "RULE-SET,Mozilla,负载均衡(散列)",
   "RULE-SET,PikPak,媒体服务",
