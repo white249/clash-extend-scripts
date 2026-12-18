@@ -25,7 +25,7 @@ const dns = {
     "geosite:cn",
     "localhost.ptlogin2.qq.com"
   ],
-  "fake-ip-filter-mode": "whitelist",
+  "fake-ip-filter-mode": "blacklist",
   "default-nameserver": [
     "223.5.5.5",
     "119.29.29.29"
