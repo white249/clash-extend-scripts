@@ -426,92 +426,110 @@ const ruleProviders = {
   "cloudflare": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Cloudflare/Cloudflare_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/cloudflare_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Cloudflare/Cloudflare.yaml",
+    "path": "./ruleset/blackmatrix7/cloudflare.yaml"
   },
   "disqus": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Disqus/Disqus_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/disqus_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Disqus/Disqus.yaml",
+    "path": "./ruleset/blackmatrix7/disqus.yaml"
   },
   "duckduckgo": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Duckduckgo/Duckduckgo_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/duckduckgo_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Duckduckgo/Duckduckgo.yaml",
+    "path": "./ruleset/blackmatrix7/duckduckgo.yaml"
+  },
+  "facebook": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Facebook/Facebook.yaml",
+    "path": "./ruleset/blackmatrix7/facebook.yaml"
   },
   "google": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/google_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google.yaml",
+    "path": "./ruleset/blackmatrix7/google.yaml"
+  },
+  "instagram": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Instagram/Instagram.yaml",
+    "path": "./ruleset/blackmatrix7/instagram.yaml"
   },
   "microsoft": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/microsoft_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml",
+    "path": "./ruleset/blackmatrix7/microsoft.yaml"
   },
   "mozilla": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Mozilla/Mozilla_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/mozilla_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Mozilla/Mozilla.yaml",
+    "path": "./ruleset/blackmatrix7/mozilla.yaml"
   },
   "pikpak": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/PikPak/PikPak_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/pikpak_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/PikPak/PikPak.yaml",
+    "path": "./ruleset/blackmatrix7/pikpak.yaml"
   },
   "tiktok": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/TikTok/TikTok_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/tiktok_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/TikTok/TikTok.yaml",
+    "path": "./ruleset/blackmatrix7/tiktok.yaml"
   },
   "telegram": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/telegram_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram.yaml",
+    "path": "./ruleset/blackmatrix7/telegram.yaml"
+  },
+  "threads": {
+    ...ruleProviderCommon,
+    "behavior": "classical",
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Threads/Threads.yaml",
+    "path": "./ruleset/blackmatrix7/threads.yaml"
   },
   "twitter": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitter/Twitter_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/twitter_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitter/Twitter.yaml",
+    "path": "./ruleset/blackmatrix7/twitter.yaml"
   },
   "twitch": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitch/Twitch_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/twitch_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitch/Twitch.yaml",
+    "path": "./ruleset/blackmatrix7/twitch.yaml"
   },
   "jsdelivr": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Jsdelivr/Jsdelivr_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/jsdelivr_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Jsdelivr/Jsdelivr.yaml",
+    "path": "./ruleset/blackmatrix7/jsdelivr.yaml"
   },
   "wikipedia": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Wikipedia/Wikipedia_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/wikipedia_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Wikipedia/Wikipedia.yaml",
+    "path": "./ruleset/blackmatrix7/wikipedia.yaml"
   },
   "yandex": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Yandex/Yandex_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/yandex_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Yandex/Yandex.yaml",
+    "path": "./ruleset/blackmatrix7/yandex.yaml"
   },
   "youtube": {
     ...ruleProviderCommon,
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/youtube_no_resolve.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube.yaml",
+    "path": "./ruleset/blackmatrix7/youtube.yaml"
   }
 };
 
@@ -526,24 +544,27 @@ const rules = [
   "RULE-SET,applications,DIRECT",
   "RULE-SET,private,DIRECT",
   "RULE-SET,direct,DIRECT",
-  "RULE-SET,lancidr,DIRECT,no-resolve",
-  "RULE-SET,cncidr,DIRECT,no-resolve",
+  "RULE-SET,lancidr,DIRECT",
+  "RULE-SET,cncidr,DIRECT",
   "RULE-SET,AI,AI节点",
-  "RULE-SET,cloudflare,延迟选优,no-resolve",
-  "RULE-SET,disqus,负载均衡(散列),no-resolve",
-  "RULE-SET,duckduckgo,负载均衡(散列),no-resolve",
-  "RULE-SET,google,谷歌服务,no-resolve",
-  "RULE-SET,microsoft,微软服务,no-resolve",
-  "RULE-SET,mozilla,负载均衡(散列),no-resolve",
-  "RULE-SET,jsdelivr,负载均衡(散列),no-resolve",
-  "RULE-SET,pikpak,媒体服务,no-resolve",
-  "RULE-SET,tiktok,媒体服务,no-resolve",
-  "RULE-SET,telegram,电报消息,no-resolve",
-  "RULE-SET,twitter,媒体服务,no-resolve",
-  "RULE-SET,twitch,媒体服务,no-resolve",
-  "RULE-SET,wikipedia,负载均衡(轮询),no-resolve",
-  "RULE-SET,yandex,延迟选优,no-resolve",
-  "RULE-SET,youtube,媒体服务,no-resolve",
+  "RULE-SET,cloudflare,延迟选优",
+  "RULE-SET,disqus,负载均衡(散列)",
+  "RULE-SET,duckduckgo,负载均衡(散列)",
+  "RULE-SET,facebook,媒体服务",
+  "RULE-SET,google,谷歌服务",
+  "RULE-SET,instagram,媒体服务",
+  "RULE-SET,microsoft,微软服务",
+  "RULE-SET,mozilla,负载均衡(散列)",
+  "RULE-SET,jsdelivr,负载均衡(散列)",
+  "RULE-SET,pikpak,媒体服务",
+  "RULE-SET,tiktok,媒体服务",
+  "RULE-SET,telegram,电报消息",
+  "RULE-SET,threads,媒体服务",
+  "RULE-SET,twitter,媒体服务",
+  "RULE-SET,twitch,媒体服务",
+  "RULE-SET,wikipedia,负载均衡(轮询)",
+  "RULE-SET,yandex,延迟选优",
+  "RULE-SET,youtube,媒体服务",
   "RULE-SET,icloud,苹果服务",
   "RULE-SET,apple,苹果服务",
   "RULE-SET,proxy,节点选择",
