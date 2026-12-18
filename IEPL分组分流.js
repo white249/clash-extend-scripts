@@ -519,12 +519,6 @@ const ruleProviders = {
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Wikipedia/Wikipedia.yaml",
     "path": "./ruleset/blackmatrix7/wikipedia.yaml"
   },
-  "yandex": {
-    ...ruleProviderCommon,
-    "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Yandex/Yandex.yaml",
-    "path": "./ruleset/blackmatrix7/yandex.yaml"
-  },
   "youtube": {
     ...ruleProviderCommon,
     "behavior": "classical",
@@ -536,7 +530,6 @@ const ruleProviders = {
 const rules = [
   "DOMAIN-SUFFIX,141ppv.com,负载均衡(轮询)",
   "DOMAIN-SUFFIX,bitwarden.com,负载均衡(散列)",
-  "DOMAIN,dictionary.cambridge.org,负载均衡(轮询)",
   "DOMAIN-SUFFIX,posthog.com,负载均衡(轮询)",
   "DOMAIN-SUFFIX,hero-sms.com,DIRECT",
   "DOMAIN,v2rayse.com,节点选择",
@@ -549,7 +542,7 @@ const rules = [
   "RULE-SET,AI,AI节点",
   "RULE-SET,cloudflare,延迟选优",
   "RULE-SET,disqus,负载均衡(散列)",
-  "RULE-SET,duckduckgo,负载均衡(散列)",
+  "RULE-SET,duckduckgo,延迟选优",
   "RULE-SET,facebook,媒体服务",
   "RULE-SET,google,谷歌服务",
   "RULE-SET,instagram,媒体服务",
@@ -562,8 +555,7 @@ const rules = [
   "RULE-SET,threads,媒体服务",
   "RULE-SET,twitter,媒体服务",
   "RULE-SET,twitch,媒体服务",
-  "RULE-SET,wikipedia,负载均衡(轮询)",
-  "RULE-SET,yandex,延迟选优",
+  "RULE-SET,wikipedia,延迟选优",
   "RULE-SET,youtube,媒体服务",
   "RULE-SET,icloud,苹果服务",
   "RULE-SET,apple,苹果服务",
