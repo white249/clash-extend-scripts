@@ -87,6 +87,28 @@ const proxyGroups = [
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg"
   },
   {
+    "name": "漏网之鱼",
+    "type": "select",
+    "proxies": [
+      "延迟选优",
+      "节点选择",
+      "🇭🇰香港节点",
+      "🇺🇸美国节点",
+      "🇯🇵日本节点",
+      "🇸🇬狮城节点",
+      "🇨🇳台湾节点",
+      "🇭🇰香港IEPL",
+      "🇺🇸美国IEPL",
+      "🇸🇬狮城IEPL",
+      "🇯🇵日本IEPL",
+      "🇨🇳台湾IEPL",
+      "故障转移",
+      "负载均衡(散列)"
+    ],
+    "filter": "^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X)).*$",
+    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
+  },
+  {
     "name": "电报消息",
     "type": "select",
     "proxies": [
@@ -106,6 +128,22 @@ const proxyGroups = [
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/telegram.svg"
   },
   {
+    "name": "AI节点",
+    "type": "select",
+    "proxies": [
+      "🇺🇸美国节点",
+      "🇯🇵日本节点",
+      "🇸🇬狮城节点",
+      "🇨🇳台湾节点",
+      "🇺🇸美国IEPL",
+      "🇸🇬狮城IEPL",
+      "🇯🇵日本IEPL",
+      "🇨🇳台湾IEPL",
+      "故障转移"
+    ],
+    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/claude.svg"
+  },
+  {
     "name": "媒体服务",
     "type": "select",
     "proxies": [
@@ -123,22 +161,6 @@ const proxyGroups = [
       "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/tiktok.svg"
-  },
-  {
-    "name": "AI节点",
-    "type": "select",
-    "proxies": [
-      "🇺🇸美国节点",
-      "🇯🇵日本节点",
-      "🇸🇬狮城节点",
-      "🇨🇳台湾节点",
-      "🇺🇸美国IEPL",
-      "🇸🇬狮城IEPL",
-      "🇯🇵日本IEPL",
-      "🇨🇳台湾IEPL",
-      "故障转移"
-    ],
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/claude.svg"
   },
   {
     "name": "谷歌服务",
@@ -182,28 +204,6 @@ const proxyGroups = [
       "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg"
-  },
-  {
-    "name": "漏网之鱼",
-    "type": "select",
-    "proxies": [
-      "延迟选优",
-      "节点选择",
-      "🇭🇰香港节点",
-      "🇺🇸美国节点",
-      "🇯🇵日本节点",
-      "🇸🇬狮城节点",
-      "🇨🇳台湾节点",
-      "🇭🇰香港IEPL",
-      "🇺🇸美国IEPL",
-      "🇸🇬狮城IEPL",
-      "🇯🇵日本IEPL",
-      "🇨🇳台湾IEPL",
-      "故障转移",
-      "负载均衡(散列)"
-    ],
-    "filter": "^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X)).*$",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
   },
   {
     "name": "延迟选优",
