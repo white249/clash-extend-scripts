@@ -16,7 +16,7 @@ const dns = {
   "cache-max-size": 2048,
   "enhanced-mode": "fake-ip",
   "fake-ip-range": "198.18.0.1/16",
-  "fake-ip-range6": "fdfe:dcba:9876::1/64",
+  "fake-ip-range6": "2001:2::/48",
   "fake-ip-filter": [
     "+.lan",
     "+.local",
