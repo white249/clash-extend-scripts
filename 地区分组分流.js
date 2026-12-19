@@ -82,6 +82,22 @@ const proxyGroups = [
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg"
   },
   {
+    "name": "漏网之鱼",
+    "type": "select",
+    "proxies": [
+      "延迟选优",
+      "🇭🇰香港节点",
+      "🇺🇸美国节点",
+      "🇯🇵日本节点",
+      "🇸🇬狮城节点",
+      "🇨🇳台湾节点",
+      "节点选择",
+      "故障转移",
+      "负载均衡(散列)"
+    ],
+    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
+  },
+  {
     "name": "电报消息",
     "type": "select",
     "proxies": [
@@ -147,22 +163,6 @@ const proxyGroups = [
       "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg"
-  },
-  {
-    "name": "漏网之鱼",
-    "type": "select",
-    "proxies": [
-      "延迟选优",
-      "🇭🇰香港节点",
-      "🇺🇸美国节点",
-      "🇯🇵日本节点",
-      "🇸🇬狮城节点",
-      "🇨🇳台湾节点",
-      "节点选择",
-      "故障转移",
-      "负载均衡(散列)"
-    ],
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
   },
   {
     "name": "延迟选优",
