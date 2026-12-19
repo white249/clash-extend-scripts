@@ -82,19 +82,6 @@ const proxyGroups = [
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg"
   },
   {
-    "name": "延迟选优",
-    "include-all": true,
-    "type": "url-test",
-    "interval": 300,
-    "timeout": 3000,
-    "url": "https://www.gstatic.com/generate_204",
-    "lazy": true,
-    "max-failed-times": 3,
-    "tolerance": 50,
-    "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
-  },
-  {
     "name": "电报消息",
     "type": "select",
     "proxies": [
@@ -154,9 +141,9 @@ const proxyGroups = [
     "name": "苹果服务",
     "type": "select",
     "proxies": [
+      "全局直连",
       "延迟选优",
       "节点选择",
-      "全局直连",
       "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg"
@@ -166,11 +153,29 @@ const proxyGroups = [
     "type": "select",
     "proxies": [
       "延迟选优",
+      "🇭🇰香港节点",
+      "🇺🇸美国节点",
+      "🇯🇵日本节点",
+      "🇸🇬狮城节点",
+      "🇨🇳台湾节点",
       "节点选择",
       "故障转移",
       "负载均衡(散列)"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
+  },
+  {
+    "name": "延迟选优",
+    "include-all": true,
+    "type": "url-test",
+    "interval": 300,
+    "timeout": 3000,
+    "url": "https://www.gstatic.com/generate_204",
+    "lazy": true,
+    "max-failed-times": 3,
+    "tolerance": 50,
+    "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
+    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
   },
   {
     "name": "故障转移",
