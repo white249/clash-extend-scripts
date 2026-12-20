@@ -90,8 +90,8 @@ const proxyGroups = [
     "name": "漏网之鱼",
     "type": "select",
     "proxies": [
-      "延迟选优",
       "节点选择",
+      "延迟选优",
       "🇭🇰香港节点",
       "🇺🇸美国节点",
       "🇯🇵日本节点",
@@ -112,6 +112,8 @@ const proxyGroups = [
     "name": "电报消息",
     "type": "select",
     "proxies": [
+      "节点选择",
+      "延迟选优",
       "🇭🇰香港节点",
       "🇺🇸美国节点",
       "🇯🇵日本节点",
@@ -122,7 +124,6 @@ const proxyGroups = [
       "🇸🇬狮城IEPL",
       "🇯🇵日本IEPL",
       "🇨🇳台湾IEPL",
-      "延迟选优",
       "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/telegram.svg"
@@ -147,25 +148,6 @@ const proxyGroups = [
     "name": "媒体服务",
     "type": "select",
     "proxies": [
-      "🇭🇰香港节点",
-      "🇺🇸美国节点",
-      "🇯🇵日本节点",
-      "🇸🇬狮城节点",
-      "🇨🇳台湾节点",
-      "🇭🇰香港IEPL",
-      "🇺🇸美国IEPL",
-      "🇸🇬狮城IEPL",
-      "🇯🇵日本IEPL",
-      "🇨🇳台湾IEPL",
-      "延迟选优",
-      "故障转移"
-    ],
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/tiktok.svg"
-  },
-  {
-    "name": "谷歌服务",
-    "type": "select",
-    "proxies": [
       "节点选择",
       "延迟选优",
       "🇭🇰香港节点",
@@ -178,8 +160,16 @@ const proxyGroups = [
       "🇸🇬狮城IEPL",
       "🇯🇵日本IEPL",
       "🇨🇳台湾IEPL",
-      "全局直连",
       "故障转移"
+    ],
+    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/tiktok.svg"
+  },
+  {
+    "name": "谷歌服务",
+    "type": "select",
+    "proxies": [
+      "节点选择",
+      "延迟选优",
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/google.svg"
   },
@@ -214,6 +204,7 @@ const proxyGroups = [
     "url": "https://www.gstatic.com/generate_204",
     "lazy": true,
     "max-failed-times": 3,
+    "hidden": true,
     "tolerance": 50,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
@@ -227,6 +218,7 @@ const proxyGroups = [
     "url": "https://www.gstatic.com/generate_204",
     "lazy": true,
     "max-failed-times": 3,
+    "hidden": true,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|港|HK|Hong ?Kong|🇭🇰|台湾|TW|Tai ?Wan|日本|JP|Japan|🇯🇵|新加坡|SG|Singapore|🇸🇬|美国|US|USA|United ?States|🇺🇸))",
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/ambulance.svg"
   },
