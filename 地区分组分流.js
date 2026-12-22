@@ -421,12 +421,10 @@ const ruleProviders = {
 const rules = [
   "RULE-SET,applications,DIRECT",
   "DOMAIN-SUFFIX,hero-sms.com,DIRECT",
-  "DOMAIN-SUFFIX,pikpak.com,媒体服务",
   "DOMAIN,v2rayse.com,节点选择",
   "RULE-SET,private,DIRECT",
   "RULE-SET,reject,广告过滤",
   "RULE-SET,AI,AI节点",
-  "RULE-SET,Cloudflare,节点选择,no-resolve",
   "RULE-SET,Facebook,媒体服务,no-resolve",
   "RULE-SET,Google,谷歌服务,no-resolve",
   "RULE-SET,MEGA,媒体服务,no-resolve",
@@ -438,8 +436,12 @@ const rules = [
   "RULE-SET,Youtube,媒体服务,no-resolve",
   "RULE-SET,icloud,苹果服务",
   "RULE-SET,apple,苹果服务",
-  "RULE-SET,tld-not-cn,节点选择",
-  "RULE-SET,gfw,节点选择",
+  "RULE-SET,proxy,节点选择",
+  "RULE-SET,direct,DIRECT",
+  "RULE-SET,lancidr,DIRECT",
+  "RULE-SET,cncidr,DIRECT",
   "RULE-SET,telegramcidr,电报消息,no-resolve",
-  "MATCH,DIRECT"
+  "GEOIP,LAN,DIRECT,no-resolve",
+  "GEOIP,CN,DIRECT,no-resolve",
+  "MATCH,节点选择"
 ];
