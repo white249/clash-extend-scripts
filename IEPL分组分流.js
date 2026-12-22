@@ -434,68 +434,75 @@ const ruleProviders = {
     "type": "http",
     "behavior": "classical",
     "interval": 259200,
-    "url": "https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt",
-    "path": "./ruleset/iab0x00/AI.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/AI/AI.yaml",
+    "path": "./ruleset/SynlenceLab/AI.yaml"
   },
-  "Facebook_No_Resolve": {
+  "Cloudflare": {
+    "type: "http",
+    "behavior": "classical",
+    "interval": 86400,
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Cloudflare/Cloudflare.yaml",
+    "path": "./ruleset/SynlenceLab/Cloudflare.yaml"
+  }
+  "Facebook": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Facebook/Facebook_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/facebook_no_resolve.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Facebook/Facebook.yaml",
+    "path": "./ruleset/SynlenceLab/facebook.yaml"
   },
-  "Google_No_Resolve": {
+  "Google": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/google_no_resolve.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Google/Google.yaml",
+    "path": "./ruleset/SynlenceLab/google.yaml"
   },
-  "MEGA_No_Resolve": {
+  "MEGA": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/MEGA/MEGA_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/mega_no_resolve.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/MEGA/MEGA.yaml",
+    "path": "./ruleset/SynlenceLab/mega.yaml"
   },
   "Microsoft": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml",
-    "path": "./ruleset/blackmatrix7/microsoft.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Microsoft/Microsoft.yaml",
+    "path": "./ruleset/SynlenceLab/microsoft.yaml"
   },
   "Mozilla": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Mozilla/Mozilla.yaml",
-    "path": "./ruleset/blackmatrix7/mozilla.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Mozilla/Mozilla.yaml",
+    "path": "./ruleset/SynlenceLab/mozilla.yaml"
   },
   "PikPak": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/PikPak/PikPak.yaml",
-    "path": "./ruleset/blackmatrix7/pikpak.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/PikPak/PikPak.yaml",
+    "path": "./ruleset/SynlenceLab/pikpak.yaml"
   },
   "TikTok": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/TikTok/TikTok.yaml",
-    "path": "./ruleset/blackmatrix7/tiktok.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/TikTok/TikTok.yaml",
+    "path": "./ruleset/SynlenceLab/tiktok.yaml"
   },
-  "Twitter_No_Resolve": {
+  "Twitter": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitter/Twitter_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/twitter_no_resolve.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Twitter/Twitter.yaml",
+    "path": "./ruleset/SynlenceLab/twitter.yaml"
   },
-  "Twitch_No_Resolve": {
+  "Twitch": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitch/Twitch_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/twitch_no_resolve.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Twitch/Twitch.yaml",
+    "path": "./ruleset/SynlenceLab/twitch.yaml"
   },
-  "Youtube_No_Resolve": {
+  "Youtube": {
     "type": "http",
     "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/youtube_no_resolve.yaml"
+    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/YouTube/YouTube.yaml",
+    "path": "./ruleset/SynlenceLab/youtube.yaml"
   }
 };
 
@@ -506,15 +513,16 @@ const rules = [
   "RULE-SET,private,DIRECT",
   "RULE-SET,reject,广告过滤",
   "RULE-SET,AI,AI节点",
-  "RULE-SET,Facebook_No_Resolve,媒体服务,no-resolve",
-  "RULE-SET,Google_No_Resolve,谷歌服务,no-resolve",
+  "RULE-SET,Cloudflare,节点选择,no-resolve",
+  "RULE-SET,Facebook,媒体服务,no-resolve",
+  "RULE-SET,Google,谷歌服务,no-resolve",
   "RULE-SET,MEGA_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,Microsoft,微软服务",
   "RULE-SET,PikPak,媒体服务",
   "RULE-SET,TikTok,媒体服务",
-  "RULE-SET,Twitter_No_Resolve,媒体服务,no-resolve",
-  "RULE-SET,Twitch_No_Resolve,媒体服务,no-resolve",
-  "RULE-SET,Youtube_No_Resolve,媒体服务,no-resolve",
+  "RULE-SET,Twitter,媒体服务,no-resolve",
+  "RULE-SET,Twitch,媒体服务,no-resolve",
+  "RULE-SET,Youtube,媒体服务,no-resolve",
   "RULE-SET,icloud,苹果服务",
   "RULE-SET,apple,苹果服务",
   "RULE-SET,tld-not-cn,节点选择",
