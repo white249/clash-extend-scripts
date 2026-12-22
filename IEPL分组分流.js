@@ -437,13 +437,6 @@ const ruleProviders = {
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/AI/AI.yaml",
     "path": "./ruleset/SynlenceLab/AI.yaml"
   },
-  "Cloudflare": {
-    "type": "http",
-    "behavior": "classical",
-    "interval": 86400,
-    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Cloudflare/Cloudflare.yaml",
-    "path": "./ruleset/SynlenceLab/Cloudflare.yaml"
-  },
   "Facebook": {
     "type": "http",
     "behavior": "classical",
