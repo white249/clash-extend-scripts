@@ -440,60 +440,63 @@ const ruleProviders = {
   "Facebook": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Facebook/Facebook.yaml",
     "path": "./ruleset/SynlenceLab/facebook.yaml"
   },
   "Google": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Google/Google.yaml",
     "path": "./ruleset/SynlenceLab/google.yaml"
   },
   "MEGA": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/MEGA/MEGA.yaml",
     "path": "./ruleset/SynlenceLab/mega.yaml"
   },
   "Microsoft": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Microsoft/Microsoft.yaml",
     "path": "./ruleset/SynlenceLab/microsoft.yaml"
-  },
-  "Mozilla": {
-    "type": "http",
-    "behavior": "classical",
-    "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Mozilla/Mozilla.yaml",
-    "path": "./ruleset/SynlenceLab/mozilla.yaml"
   },
   "PikPak": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/PikPak/PikPak.yaml",
     "path": "./ruleset/SynlenceLab/pikpak.yaml"
   },
   "TikTok": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/TikTok/TikTok.yaml",
     "path": "./ruleset/SynlenceLab/tiktok.yaml"
   },
   "Twitter": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Twitter/Twitter.yaml",
     "path": "./ruleset/SynlenceLab/twitter.yaml"
   },
   "Twitch": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Twitch/Twitch.yaml",
     "path": "./ruleset/SynlenceLab/twitch.yaml"
   },
   "Youtube": {
     "type": "http",
     "behavior": "classical",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/YouTube/YouTube.yaml",
     "path": "./ruleset/SynlenceLab/youtube.yaml"
   }
