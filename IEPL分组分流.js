@@ -395,12 +395,12 @@ const ruleProviders = {
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/gfw.txt",
     "path": "./ruleset/loyalsoldier/gfw.yaml"
   },
-  "told-not-cn": {
+  "tld-not-cn": {
     "type": "http",
     "behavior": "domain",
     "interval": 86400,
-    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/told-not-cn.txt",
-    "path": "./ruleset/loyalsoldier/told-not-cn.yaml"
+    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/tld-not-cn.txt",
+    "path": "./ruleset/loyalsoldier/tld-not-cn.yaml"
   },
   "telegramcidr": {
     "type": "http",
@@ -517,7 +517,7 @@ const rules = [
   "RULE-SET,Youtube_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,icloud,苹果服务",
   "RULE-SET,apple,苹果服务",
-  "RULE-SET,told-not-cn,节点选择",
+  "RULE-SET,tld-not-cn,节点选择",
   "RULE-SET,gfw,节点选择",
   "RULE-SET,telegramcidr,电报消息,no-resolve",
   "MATCH,DIRECT"
