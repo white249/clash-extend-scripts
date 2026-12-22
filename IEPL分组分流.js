@@ -529,7 +529,7 @@ const rules = [
   "RULE-SET,lancidr,DIRECT",
   "RULE-SET,cncidr,DIRECT",
   "RULE-SET,telegramcidr,电报消息,no-resolve",
-  "GEOIP,LAN,DIRECT,no-resolve",
-  "GEOIP,CN,DIRECT,no-resolve",
+  "GEOIP,LAN,DIRECT",
+  "GEOIP,CN,DIRECT",
   "MATCH,节点选择"
 ];
