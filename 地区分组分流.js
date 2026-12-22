@@ -33,7 +33,7 @@ const dns = {
   "nameserver-policy": {
     "geosite:cn": "https://doh.pub/dns-query",
     "www.baidu.com": "114.114.114.114",
-    "geosite:github": "114.114.114.114"
+    "geosite:github": "114.114.114.114",
     "geosite:telegram": "223.5.5.5"
   },
   "nameserver": [
@@ -43,8 +43,8 @@ const dns = {
   "fallback": [],
   "fallback-lazy-query": true,
   "proxy-server-nameserver": [
-    - "https://doh.pub/dns-query"
-    - "https://114.114.114.114/dns-query"
+    "https://doh.pub/dns-query",
+    "https://114.114.114.114/dns-query"
   ],
   "fallback-filter": {
     "geoip": true,
@@ -224,6 +224,7 @@ const proxyGroups = [
     "hidden": true,
     "tolerance": 50,
     "filter": "(?i)新加坡|SG|Singapore|🇸🇬",
+  },
   {
     "name": "🇺🇸美国节点",
     "include-all": true,
@@ -244,6 +245,7 @@ const proxyGroups = [
       "DIRECT"
     ],
     "hidden": true,
+  },
   {
     "name": "广告过滤",
     "type": "select",
