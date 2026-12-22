@@ -13,7 +13,7 @@ const dns = {
   "ipv6": true,
   "respect-rules": true,
   "cache-algorithm": "arc",
-  "cache-max-size": 2048,
+  "cache-max-size": 8192,
   "enhanced-mode": "fake-ip",
   "fake-ip-range": "198.18.0.1/16",
   "fake-ip-range6": "2001:2::/48",
@@ -32,22 +32,19 @@ const dns = {
   ],
   "nameserver-policy": {
     "geosite:cn": "https://doh.pub/dns-query",
-    "www.baidu.com": "114.114.114.114"
+    "www.baidu.com": "114.114.114.114",
+    "geosite:github": "114.114.114.114"
+    "geosite:telegram": "223.5.5.5"
   },
   "nameserver": [
     "https://doh.pub/dns-query",
-    "https://dns.alidns.com/dns-query"
+    "https://114.114.114.114/dns-query"
   ],
-  "fallback": [
-    "tls://8.8.4.4",
-    "tls://1.1.1.1"
-  ],
+  "fallback": [],
   "fallback-lazy-query": true,
   "proxy-server-nameserver": [
-    "https://doh.pub/dns-query",
-    "https://cloudflare-dns.com/dns-query",
-    "https://dns.google/dns-query",
-    "https://1.1.1.1/dns-query"
+    - "https://doh.pub/dns-query"
+    - "https://114.114.114.114/dns-query"
   ],
   "fallback-filter": {
     "geoip": true,
@@ -71,6 +68,7 @@ const proxyGroups = [
     "name": "节点选择",
     "type": "select",
     "proxies": [
+      "延迟选优",
       "🇭🇰香港节点",
       "🇺🇸美国节点",
       "🇯🇵日本节点",
@@ -81,32 +79,9 @@ const proxyGroups = [
       "🇸🇬狮城IEPL",
       "🇯🇵日本IEPL",
       "🇨🇳台湾IEPL",
-      "延迟选优",
       "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg"
-  },
-  {
-    "name": "漏网之鱼",
-    "type": "select",
-    "proxies": [
-      "节点选择",
-      "延迟选优",
-      "🇭🇰香港节点",
-      "🇺🇸美国节点",
-      "🇯🇵日本节点",
-      "🇸🇬狮城节点",
-      "🇨🇳台湾节点",
-      "🇭🇰香港IEPL",
-      "🇺🇸美国IEPL",
-      "🇸🇬狮城IEPL",
-      "🇯🇵日本IEPL",
-      "🇨🇳台湾IEPL",
-      "故障转移",
-      "负载均衡(散列)"
-    ],
-    "filter": "^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X)).*$",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/fish.svg"
   },
   {
     "name": "电报消息",
@@ -178,9 +153,7 @@ const proxyGroups = [
     "type": "select",
     "proxies": [
       "全局直连",
-      "延迟选优",
       "节点选择",
-      "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/microsoft.svg"
   },
@@ -189,9 +162,7 @@ const proxyGroups = [
     "type": "select",
     "proxies": [
       "全局直连",
-      "延迟选优",
       "节点选择",
-      "故障转移"
     ],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/apple.svg"
   },
@@ -207,7 +178,6 @@ const proxyGroups = [
     "hidden": true,
     "tolerance": 50,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|dns|PRO|IEPL|X))",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/speed.svg"
   },
   {
     "name": "故障转移",
@@ -220,35 +190,6 @@ const proxyGroups = [
     "max-failed-times": 3,
     "hidden": true,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|港|HK|Hong ?Kong|🇭🇰|台湾|TW|Tai ?Wan|日本|JP|Japan|🇯🇵|新加坡|SG|Singapore|🇸🇬|美国|US|USA|United ?States|🇺🇸))",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/ambulance.svg"
-  },
-  {
-    "name": "负载均衡(散列)",
-    "include-all": true,
-    "type": "load-balance",
-    "strategy": "consistent-hashing",
-    "interval": 300,
-    "timeout": 3000,
-    "url": "https://www.gstatic.com/generate_204",
-    "lazy": true,
-    "max-failed-times": 3,
-    "hidden": true,
-    "filter": "(?i)^(?!.*(官网|到期|剩余流量|测试|pro|IEPL|X))",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/merry_go.svg"
-  },
-  {
-    "name": "负载均衡(轮询)",
-    "include-all": true,
-    "type": "load-balance",
-    "strategy": "round-robin",
-    "interval": 300,
-    "timeout": 3000,
-    "url": "https://www.gstatic.com/generate_204",
-    "lazy": true,
-    "max-failed-times": 3,
-    "hidden": true,
-    "filter": "(?i)^(?!.*(官网|到期|剩余流量|pro|IEPL|X))",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/merry_go.svg"
   },
   {
     "name": "🇭🇰香港节点",
@@ -263,7 +204,6 @@ const proxyGroups = [
     "tolerance": 50,
     "filter": "(?i)港|HK|Hong ?Kong|🇭🇰",
     "exclude-filter": "(?i)IEPL|PRO|X",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/hk.svg"
   },
   {
     "name": "🇭🇰香港IEPL",
@@ -277,7 +217,6 @@ const proxyGroups = [
     "hidden": true,
     "tolerance": 50,
     "filter": "(?i)(港|HK|Hong ?Kong|🇭🇰).*(IEPL|PRO|X)",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/hk.svg"
   },
   {
     "name": "🇨🇳台湾节点",
@@ -292,7 +231,6 @@ const proxyGroups = [
     "tolerance": 50,
     "filter": "(?i)台|TW|Tai ?Wan",
     "exclude-filter": "(?i)IEPL|PRO|X",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/tw.svg"
   },
   {
     "name": "🇨🇳台湾IEPL",
@@ -306,7 +244,6 @@ const proxyGroups = [
     "hidden": true,
     "tolerance": 50,
     "filter": "(?i)(台|TW|Tai ?Wan).*(IEPL|PRO|X)",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/tw.svg"
   },
   {
     "name": "🇯🇵日本节点",
@@ -321,7 +258,6 @@ const proxyGroups = [
     "tolerance": 50,
     "filter": "(?i)日本|JP|Japan|🇯🇵",
     "exclude-filter": "(?i)IEPL|PRO|X",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/jp.svg"
   },
   {
     "name": "🇯🇵日本IEPL",
@@ -335,7 +271,6 @@ const proxyGroups = [
     "hidden": true,
     "tolerance": 50,
     "filter": "(?i)(日本|JP|Japan|🇯🇵).*(IEPL|PRO|X)",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/jp.svg"
   },
   {
     "name": "🇸🇬狮城节点",
@@ -350,7 +285,6 @@ const proxyGroups = [
     "tolerance": 50,
     "filter": "(?i)新加坡|SG|Singapore|🇸🇬",
     "exclude-filter": "(?i)IEPL|PRO|X",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/sg.svg"
   },
   {
     "name": "🇸🇬狮城IEPL",
@@ -364,7 +298,6 @@ const proxyGroups = [
     "hidden": true,
     "tolerance": 50,
     "filter": "(?i)(新加坡|SG|Singapore|🇸🇬).*(IEPL|PRO)",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/sg.svg"
   },
   {
     "name": "🇺🇸美国节点",
@@ -379,7 +312,6 @@ const proxyGroups = [
     "tolerance": 50,
     "filter": "(?i)美国|US|USA|United ?States|🇺🇸",
     "exclude-filter": "(?i)IEPL|PRO|X",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/us.svg"
   },
   {
     "name": "🇺🇸美国IEPL",
@@ -393,7 +325,6 @@ const proxyGroups = [
     "hidden": true,
     "tolerance": 50,
     "filter": "(?i)(美国|US|USA|United ?States|🇺🇸).*(IEPL|PRO)",
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/us.svg"
   },
   {
     "name": "全局直连",
@@ -402,7 +333,6 @@ const proxyGroups = [
       "DIRECT"
     ],
     "hidden": true,
-    "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/link.svg"
   },
   {
     "name": "广告过滤",
@@ -415,148 +345,154 @@ const proxyGroups = [
   }
 ];
 
-const ruleProviderCommon = {
-  "type": "http",
-  "format": "yaml",
-  "interval": 259200
-};
-
 const ruleProviders = {
-  "icloud": {
-    ...ruleProviderCommon,
+  "reject": {
+    "type": "http",
     "behavior": "domain",
+    "interval": 86400,
+    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt",
+    "path": "./ruleset/loyalsoldier/reject.yaml"
+  },
+  "icloud": {
+    "type": "http",
+    "behavior": "domain",
+    "interval": 86400,
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/icloud.txt",
     "path": "./ruleset/loyalsoldier/icloud.yaml"
   },
   "apple": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "domain",
+    "interval": 86400,
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/apple.txt",
     "path": "./ruleset/loyalsoldier/apple.yaml"
   },
-  "direct": {
-    ...ruleProviderCommon,
+  "proxy": {
+    "type": "http",
     "behavior": "domain",
+    "interval": 86400,
+    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt",
+    "path": "./ruleset/loyalsoldier/proxy.yaml"
+  },
+  "direct": {
+    "type": "http",
+    "behavior": "domain",
+    "interval": 86400,
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt",
     "path": "./ruleset/loyalsoldier/direct.yaml"
   },
   "private": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "domain",
+    "interval": 86400,
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt",
     "path": "./ruleset/loyalsoldier/private.yaml"
   },
-  "cncidr": {
-    ...ruleProviderCommon,
+  "gfw": {
+    "type": "http",
+    "behavior": "domain",
+    "interval": 86400,
+    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/gfw.txt",
+    "path": "./ruleset/loyalsoldier/gfw.yaml"
+  },
+  "told-not-cn": {
+    "type": "http",
+    "behavior": "domain",
+    "interval": 86400,
+    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/told-not-cn.txt",
+    "path": "./ruleset/loyalsoldier/told-not-cn.yaml"
+  },
+  "telegramcidr": {
+    "type": "http",
     "behavior": "ipcidr",
+    "interval": 86400,
+    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/telegramcidr.txt",
+    "path": "./ruleset/loyalsoldier/telegramcidr.yaml"
+  },
+  "cncidr": {
+    "type": "http",
+    "behavior": "ipcidr",
+    "interval": 86400,
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/cncidr.txt",
     "path": "./ruleset/loyalsoldier/cncidr.yaml"
   },
   "lancidr": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "ipcidr",
+    "interval": 86400,
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/lancidr.txt",
     "path": "./ruleset/loyalsoldier/lancidr.yaml"
   },
   "applications": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
+    "interval": 86400,
     "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/applications.txt",
     "path": "./ruleset/loyalsoldier/applications.yaml"
   },
-  "proxy": {
-    ...ruleProviderCommon,
-    "behavior": "domain",
-    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt",
-    "path": "./ruleset/loyalsoldier/proxy.yaml"
-  },
-  "reject": {
-    ...ruleProviderCommon,
-    "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt",
-    "path": "./ruleset/loyalsoldier/reject.yaml"
-  },
   "AI": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
-    "format": "text",
+    "interval": 259200,
     "url": "https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt",
-    "path": "./ruleset/iab0x00/AI.txt"
-  },
-  "Cloudflare_No_Resolve": {
-    ...ruleProviderCommon,
-    "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Cloudflare/Cloudflare_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/cloudflare_no_resolve.yaml"
+    "path": "./ruleset/iab0x00/AI.yaml"
   },
   "Facebook_No_Resolve": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Facebook/Facebook_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/facebook_no_resolve.yaml"
   },
   "Google_No_Resolve": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/google_no_resolve.yaml"
   },
   "MEGA_No_Resolve": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/MEGA/MEGA_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/mega_no_resolve.yaml"
   },
   "Microsoft": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml",
     "path": "./ruleset/blackmatrix7/microsoft.yaml"
   },
   "Mozilla": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Mozilla/Mozilla.yaml",
     "path": "./ruleset/blackmatrix7/mozilla.yaml"
   },
   "PikPak": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/PikPak/PikPak.yaml",
     "path": "./ruleset/blackmatrix7/pikpak.yaml"
   },
   "TikTok": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/TikTok/TikTok.yaml",
     "path": "./ruleset/blackmatrix7/tiktok.yaml"
   },
-  "telegramcidr": {
-    ...ruleProviderCommon,
-    "behavior": "ipcidr",
-    "url": "https://fastly.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/telegramcidr.txt",
-    "path": "./ruleset/loyalsoldier/telegramcidr.yaml"
-  },
-  "Telegram_No_Resolve": {
-    ...ruleProviderCommon,
-    "behavior": "classical",
-    "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram_No_Resolve.yaml",
-    "path": "./ruleset/blackmatrix7/telegram_no_resolve.yaml"
-  },
   "Twitter_No_Resolve": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitter/Twitter_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/twitter_no_resolve.yaml"
   },
   "Twitch_No_Resolve": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitch/Twitch_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/twitch_no_resolve.yaml"
   },
   "Youtube_No_Resolve": {
-    ...ruleProviderCommon,
+    "type": "http",
     "behavior": "classical",
     "url": "https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube_No_Resolve.yaml",
     "path": "./ruleset/blackmatrix7/youtube_no_resolve.yaml"
@@ -564,32 +500,25 @@ const ruleProviders = {
 };
 
 const rules = [
+  "RULE-SET,applications,DIRECT",
   "DOMAIN-SUFFIX,hero-sms.com,DIRECT",
   "DOMAIN,v2rayse.com,节点选择",
-  "RULE-SET,reject,广告过滤",
-  "RULE-SET,applications,DIRECT",
   "RULE-SET,private,DIRECT",
+  "RULE-SET,reject,广告过滤",
   "RULE-SET,AI,AI节点",
-  "RULE-SET,Cloudflare_No_Resolve,漏网之鱼,no-resolve",
   "RULE-SET,Facebook_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,Google_No_Resolve,谷歌服务,no-resolve",
   "RULE-SET,MEGA_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,Microsoft,微软服务",
-  "RULE-SET,Mozilla,漏网之鱼",
   "RULE-SET,PikPak,媒体服务",
   "RULE-SET,TikTok,媒体服务",
-  "RULE-SET,Telegram_No_Resolve,电报消息,no-resolve",
-  "RULE-SET,telegramcidr,电报消息,no-resolve",
   "RULE-SET,Twitter_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,Twitch_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,Youtube_No_Resolve,媒体服务,no-resolve",
   "RULE-SET,icloud,苹果服务",
   "RULE-SET,apple,苹果服务",
-  "RULE-SET,proxy,节点选择",
-  "RULE-SET,direct,DIRECT",
-  "RULE-SET,lancidr,DIRECT",
-  "RULE-SET,cncidr,DIRECT",
-  "GEOIP,LAN,DIRECT,no-resolve",
-  "GEOIP,CN,DIRECT,no-resolve",
-  "MATCH,漏网之鱼"
+  "RULE-SET,told-not-cn,节点选择",
+  "RULE-SET,gfw,节点选择",
+  "RULE-SET,telegramcidr,电报消息,no-resolve",
+  "MATCH,DIRECT"
 ];
