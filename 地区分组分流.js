@@ -421,6 +421,7 @@ const ruleProviders = {
 const rules = [
   "RULE-SET,applications,DIRECT",
   "DOMAIN-SUFFIX,hero-sms.com,DIRECT",
+  "DOMAIN-SUFFIX,pikpak.com,媒体服务",
   "DOMAIN,v2rayse.com,节点选择",
   "RULE-SET,private,DIRECT",
   "RULE-SET,reject,广告过滤",
