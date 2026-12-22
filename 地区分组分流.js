@@ -350,12 +350,12 @@ const ruleProviders = {
     "path": "./ruleset/SynlenceLab/AI.yaml"
   },
   "Cloudflare": {
-    "type: "http",
+    "type": "http",
     "behavior": "classical",
     "interval": 86400,
     "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Clash/Cloudflare/Cloudflare.yaml",
     "path": "./ruleset/SynlenceLab/Cloudflare.yaml"
-  }
+  },
   "Facebook": {
     "type": "http",
     "behavior": "classical",
@@ -428,7 +428,7 @@ const rules = [
   "RULE-SET,Cloudflare,节点选择,no-resolve",
   "RULE-SET,Facebook,媒体服务,no-resolve",
   "RULE-SET,Google,谷歌服务,no-resolve",
-  "RULE-SET,MEGA_No_Resolve,媒体服务,no-resolve",
+  "RULE-SET,MEGA,媒体服务,no-resolve",
   "RULE-SET,Microsoft,微软服务",
   "RULE-SET,PikPak,媒体服务",
   "RULE-SET,TikTok,媒体服务",
