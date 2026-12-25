@@ -1,67 +1,10 @@
 function main(config) {
-  config["dns"] = dns;
   config["proxy-groups"] = proxyGroups;
   config["rule-providers"] = ruleProviders;
   config["rules"] = rules;
 
   return config;
 }
-
-const dns = {
-  "enable": true,
-  "listen": "0.0.0.0:1053",
-  "ipv6": true,
-  "respect-rules": true,
-  "cache-algorithm": "arc",
-  "cache-max-size": 8192,
-  "enhanced-mode": "fake-ip",
-  "fake-ip-range": "198.18.0.1/16",
-  "fake-ip-range6": "2001:2::/48",
-  "fake-ip-filter": [
-    "+.lan",
-    "+.local",
-    "geosite:private",
-    "geosite:connectivity-check",
-    "geosite:cn",
-    "localhost.ptlogin2.qq.com"
-  ],
-  "fake-ip-filter-mode": "blacklist",
-  "default-nameserver": [
-    "223.5.5.5",
-    "119.29.29.29"
-  ],
-  "nameserver-policy": {
-    "geosite:cn": "https://doh.pub/dns-query",
-    "www.baidu.com": "114.114.114.114",
-    "geosite:github": "114.114.114.114",
-    "geosite:telegram": "223.5.5.5"
-  },
-  "nameserver": [
-    "https://doh.pub/dns-query",
-    "https://114.114.114.114/dns-query"
-  ],
-  "fallback": [],
-  "fallback-lazy-query": true,
-  "proxy-server-nameserver": [
-    "https://doh.pub/dns-query",
-    "https://114.114.114.114/dns-query"
-  ],
-  "fallback-filter": {
-    "geoip": true,
-    "geoip-code": "CN",
-    "geosite": [
-      "gfw"
-    ],
-    "ipcidr": [
-      "240.0.0.0/4"
-    ],
-    "domain": [
-      "+.google.com",
-      "+.facebook.com",
-      "+.youtube.com"
-    ]
-  }
-};
 
 const proxyGroups = [
   {
