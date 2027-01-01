@@ -93,11 +93,9 @@ const proxyGroups = [
     "name": "故障转移",
     "include-all": true,
     "type": "fallback",
-    "interval": 300,
-    "timeout": 3000,
     "url": "https://www.gstatic.com/generate_204",
     "lazy": true,
-    "max-failed-times": 3,
+    "max-failed-times": 2,
     "hidden": true,
     "filter": "(?i)^(?!.*(官网|到期|剩余流量|港|HK|Hong ?Kong|🇭🇰|台湾|TW|Tai ?Wan|日本|JP|Japan|🇯🇵|新加坡|SG|Singapore|🇸🇬|美国|US|USA|United ?States|🇺🇸))",
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/ambulance.svg"
